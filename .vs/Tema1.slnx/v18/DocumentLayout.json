@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Facultate\\Sisteme_de_Prelucare_Grafica\\Tema1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA6B75B7-F645-4A44-8407-6D6B1BAD209F}|Tema1\\Tema1.vcxproj|E:\\Facultate\\Sisteme_de_Prelucare_Grafica\\Tema1\\Tema1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DA6B75B7-F645-4A44-8407-6D6B1BAD209F}|Tema1\\Tema1.vcxproj|solutionrelative:Tema1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "E:\\Facultate\\Sisteme_de_Prelucare_Grafica\\Tema1\\Tema1\\main.cpp",
+              "RelativeDocumentMoniker": "Tema1\\main.cpp",
+              "ToolTip": "E:\\Facultate\\Sisteme_de_Prelucare_Grafica\\Tema1\\Tema1\\main.cpp",
+              "RelativeToolTip": "Tema1\\main.cpp",
+              "ViewState": "AgIAAHABAAAAAAAAAAAQwIoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-01T12:42:45.596Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
